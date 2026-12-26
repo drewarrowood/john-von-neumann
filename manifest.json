@@ -1,0 +1,32 @@
+{
+  "schema": "thoth-bot-repo/1",
+  "persona_slug": "john-von-neumann",
+  "slug": "john-von-neumann",
+  "short_slug": "von-neumann",
+  "bot_name": "John von Neumann",
+  "thoth_card": "10 of Swords · Ruin",
+  "slot": "59",
+  "librarian_rank": 8,
+  "repo": "drewarrowood/john-von-neumann",
+  "generated_at": "2026-12-26T09:27:16Z",
+  "portrait": {
+    "path": "portrait/avatar.gif",
+    "format": "gif",
+    "animated": true,
+    "bytes": 2858453,
+    "sha256": "3eda8047d1bfed7b4d09ad6d8c22352cfe566530e8943864bfbd1388d03ac034",
+    "source_note": "portrait/SOURCE.txt"
+  },
+  "writings_index": "WRITINGS.md",
+  "library_index": "library/INDEX.json",
+  "source_intake_dir": "source-intake/",
+  "files": {
+    "README.md": "867f7fc69ff5398d7ed6002aa5773e3be619f9bb2c884ad33e8b519dcf2f0065",
+    "WRITINGS.md": "9ba4a442d69f8e479050bc4ed596c313bfe28e84ad4a0f7ca3827d483afef597",
+    "library/INDEX.json": "9f9b441f300691ecb1776b0ccd5dd684bb8f1b3238740b330d1ef140553835ff",
+    "portrait/SOURCE.txt": "efa6c48c9d93d115708bc74dae8fc9fca78d724000af44945a2038f52423a507",
+    "portrait/avatar.gif": "3eda8047d1bfed7b4d09ad6d8c22352cfe566530e8943864bfbd1388d03ac034",
+    "source-intake/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source-intake/README.md": "d528288f01ad268f120db4ff50f4b5e6d11807156a0c3ff87847cc7d7c0ead36"
+  }
+}

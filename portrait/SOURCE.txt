@@ -1,0 +1,7 @@
+Persona: John von Neumann
+Primary portrait: portrait/avatar.gif
+Format: Animated GIF (gif)
+Animated: true
+Bytes: 2858453
+SHA-256: 3eda8047d1bfed7b4d09ad6d8c22352cfe566530e8943864bfbd1388d03ac034
+Provenance: Exported persona portrait synced via Thoth deck Librarian protocol.
