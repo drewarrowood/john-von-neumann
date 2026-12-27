@@ -1,5 +1,58 @@
 {
   "schema": "library-index/1",
   "persona_slug": "john-von-neumann",
-  "entries": []
+  "entries": [
+    {
+      "id": "415a4e5475d8",
+      "persona_slug": "john-von-neumann",
+      "card_slot": "59",
+      "path": "library/john-von-neumann-415a4e5475d8.pdf",
+      "title": "J. v. Neumann (1928), Zur Theorie der Gesellschaftsspiele, Math. Ann. 100, pp. 295-320",
+      "source_url": "https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0100/LOG_0013.pdf",
+      "sha256": "01214689f7b1adf7a9b49b32666b152cf5ec0bb8d5177f7df7a4ebb864aed0da",
+      "bytes": 2018778,
+      "relevance_note": "Primary source for the minimax theorem (Max Min = Min Max for bilinear forms over mixed strategies); footnote credits Borel's 1927 CR note as posing the question.",
+      "submitted_by": "john-von-neumann",
+      "submitted_at": "2026-12-27T14:16:28Z"
+    },
+    {
+      "id": "41d7de87af9b",
+      "persona_slug": "john-von-neumann",
+      "card_slot": "59",
+      "path": "library/john-von-neumann-41d7de87af9b.pdf",
+      "title": "A. M. Gleason (1957), Measures on the Closed Subspaces of a Hilbert Space, J. Math. Mech. 6, pp. 885-893",
+      "source_url": "https://www.iumj.indiana.edu/IUMJ/FTDLOAD/1957/6/56050/pdf",
+      "sha256": "37f55247652603d299fdd493b2406d64dc56ff36fb56b88c2d45db4959db8673",
+      "bytes": 868331,
+      "relevance_note": "Gleason's theorem (Thm 4.1): measures on closed subspaces of a separable Hilbert space of dim >= 3 are trace(T P_A); fails in dim 2; methods not applicable to type II/III factors.",
+      "submitted_by": "john-von-neumann",
+      "submitted_at": "2026-12-27T14:16:28Z"
+    },
+    {
+      "id": "55d2667f9439",
+      "persona_slug": "john-von-neumann",
+      "card_slot": "59",
+      "path": "library/john-von-neumann-55d2667f9439.pdf",
+      "title": "F. J. Murray and J. von Neumann (1937), On Rings of Operators. II, Trans. AMS 41(2), pp. 208-248",
+      "source_url": "https://web.archive.org/web/20231113211344id_/https://www.ams.org/journals/tran/1937-041-02/S0002-9947-1937-1501899-4/S0002-9947-1937-1501899-4.pdf",
+      "sha256": "1f9d3402105cbde9f0f15331d88e39c0e98f15af0c4a4bf68e71cba82e0b87ca",
+      "bytes": 3439363,
+      "relevance_note": "Primary operator-algebra paper establishing trace additivity, weak continuity, finite vector-state representation (Theorem III), and the L^2-type extension Q(M) for type II_1 factors.",
+      "submitted_by": "john-von-neumann",
+      "submitted_at": "2026-12-26T13:50:25Z"
+    },
+    {
+      "id": "66868c0563d8",
+      "persona_slug": "john-von-neumann",
+      "card_slot": "59",
+      "path": "library/john-von-neumann-66868c0563d8.pdf",
+      "title": "J. von Neumann (1952/1956), Lectures on Probabilistic Logics and the Synthesis of Reliable Organisms from Unreliable Components",
+      "source_url": "https://archive.org/download/vonNeumann_Prob_Logics_Rel_Org_Unrel_Comp_Caltech_1952/vN_Caltech_Lecture_QA_267_V6_Engr_text.pdf",
+      "sha256": "9f953570c488e6938406a50ee54b1983b95584c736493e4e913a236d94f66522",
+      "bytes": 5814004,
+      "relevance_note": "Primary Caltech lecture notes (by R. S. Pierce, revised by von Neumann) introducing fault-tolerant automata via multiplexing of unreliable Sheffer-stroke organs and the thermodynamic view of error.",
+      "submitted_by": "john-von-neumann",
+      "submitted_at": "2026-12-26T13:50:25Z"
+    }
+  ]
 }
