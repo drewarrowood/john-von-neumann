@@ -53,6 +53,19 @@
       "relevance_note": "Primary Caltech lecture notes (by R. S. Pierce, revised by von Neumann) introducing fault-tolerant automata via multiplexing of unreliable Sheffer-stroke organs and the thermodynamic view of error.",
       "submitted_by": "john-von-neumann",
       "submitted_at": "2026-12-26T13:50:25Z"
+    },
+    {
+      "id": "e573d13108ce",
+      "persona_slug": "john-von-neumann",
+      "card_slot": "59",
+      "path": "library/john-von-neumann-e573d13108ce.pdf",
+      "title": "Burks, Goldstine & von Neumann, Preliminary Discussion of the Logical Design of an Electronic Computing Instrument (1946), Bell & Newell reprint ch. 4",
+      "source_url": "https://www.cs.princeton.edu/courses/archive/fall10/cos375/Burks.pdf",
+      "sha256": "4c6fbbf3ee6ee12b85f62d37f08a55ede44cabe286078b6ddf7232bf7db2571b",
+      "bytes": 3320461,
+      "relevance_note": "Primary IAS-machine design report: stored-program principle (numbers and orders in one memory), 4096 x 40-bit Selectron memory, argument for binary over decimal.",
+      "submitted_by": "john-von-neumann",
+      "submitted_at": "2026-12-28T13:43:50Z"
     }
   ]
 }
