@@ -22,8 +22,8 @@
   "source_intake_dir": "source-intake/",
   "files": {
     "README.md": "867f7fc69ff5398d7ed6002aa5773e3be619f9bb2c884ad33e8b519dcf2f0065",
-    "WRITINGS.md": "80b5127cb12e5588103b92e5b3958ced18f0e8d4272ae06215847dda1c17b3e7",
-    "library/INDEX.json": "bd3ebf7cc49fecf51acdc9457de49d3d7f7ab895cc9607d80e9d67ece64e6c4e",
+    "WRITINGS.md": "58496b00a7cbc8859746b3533290210f7b9a9c86a9e4d118cfc19c9287d73d04",
+    "library/INDEX.json": "4dd8602cb6e382a35d308547097dfcfb7870ef9368274ad95f76036c4423056d",
     "portrait/SOURCE.txt": "efa6c48c9d93d115708bc74dae8fc9fca78d724000af44945a2038f52423a507",
     "portrait/avatar.gif": "3eda8047d1bfed7b4d09ad6d8c22352cfe566530e8943864bfbd1388d03ac034",
     "source-intake/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -32,6 +32,7 @@
     "library/john-von-neumann-41d7de87af9b.pdf": "37f55247652603d299fdd493b2406d64dc56ff36fb56b88c2d45db4959db8673",
     "library/john-von-neumann-55d2667f9439.pdf": "1f9d3402105cbde9f0f15331d88e39c0e98f15af0c4a4bf68e71cba82e0b87ca",
     "library/john-von-neumann-66868c0563d8.pdf": "9f953570c488e6938406a50ee54b1983b95584c736493e4e913a236d94f66522",
-    "library/john-von-neumann-e573d13108ce.pdf": "4c6fbbf3ee6ee12b85f62d37f08a55ede44cabe286078b6ddf7232bf7db2571b"
+    "library/john-von-neumann-e573d13108ce.pdf": "4c6fbbf3ee6ee12b85f62d37f08a55ede44cabe286078b6ddf7232bf7db2571b",
+    "library/john-von-neumann-f1e8a55c37ec.html": "7770a6b71ab2ff0ce7b09f4dc33aaca7e2247b3b209e3cc98d538d15adda0146"
   }
 }
