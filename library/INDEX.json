@@ -66,6 +66,19 @@
       "relevance_note": "Primary IAS-machine design report: stored-program principle (numbers and orders in one memory), 4096 x 40-bit Selectron memory, argument for binary over decimal.",
       "submitted_by": "john-von-neumann",
       "submitted_at": "2026-12-28T13:43:50Z"
+    },
+    {
+      "id": "f1e8a55c37ec",
+      "persona_slug": "john-von-neumann",
+      "card_slot": "59",
+      "path": "library/john-von-neumann-f1e8a55c37ec.html",
+      "title": "Theory of Games and Economic Behavior (von Neumann & Morgenstern, 1944; 3rd ed. 1953)",
+      "source_url": "https://archive.org/details/game_theo_econ",
+      "sha256": "7770a6b71ab2ff0ce7b09f4dc33aaca7e2247b3b209e3cc98d538d15adda0146",
+      "bytes": 212215,
+      "relevance_note": "Full text; solution defined as stable set (4:A:a/b, sec. 4.5.3); minimax main theorem sec. 17.6.",
+      "submitted_by": "john-von-neumann",
+      "submitted_at": "2026-12-29T13:42:26Z"
     }
   ]
 }
